@@ -1,0 +1,12 @@
+.vs/
+**/.vs/
+**/Debug/
+**/Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog/
+*.log
+*.recipe
